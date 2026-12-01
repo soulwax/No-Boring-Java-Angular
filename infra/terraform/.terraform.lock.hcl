@@ -26,25 +26,25 @@ provider "registry.terraform.io/integrations/github" {
 }
 
 provider "registry.terraform.io/vercel/vercel" {
-  version     = "5.26.1"
+  version     = "5.28.0"
   constraints = "~> 5.26"
   hashes = [
-    "h1:FxsEGJbaplA3FOdGR17r81erEp0VQWMB+W2vBVTlK9k=",
-    "h1:rLZY/r56WBpqK5Nk7dOpxc+jLCMunUDfGD9OZ5tgygg=",
-    "h1:zRdhRrY8WaF1fxJseQwHXmkk6OADF55YPSnDqEk6Q6M=",
-    "zh:23ffc0d1d043ebadcc7c092d24173e2b82a113ef0e15caa0981079a081f0d1bd",
-    "zh:2d7a5f5ca138fb150d3eef5309ee9943c82ea123756f9caf33198ad861b48784",
-    "zh:51a92552ff2e0d0038df23b764c0ecffb17ee0b6ba4ce710bf2af7b7376e7048",
-    "zh:63621cb1396953a271c71382899fb1da1cf28ff58943ea88fc7633210399d30d",
-    "zh:643616bd1b55e2b76550892f18eba60d668f814c6c83a527b02f601f2d7e95f9",
-    "zh:7a1e1a24fa37aae4fc29a1144ae08f4788b08316acb314a3a0f06a674e7f021a",
-    "zh:7d37a0d66bf9ffcf3238c92864e5f47642dc04158a61fb8c818455fb1e6071af",
-    "zh:866e22abb585e81e5c5aa36a4c2c835e7e09513d7a418a639225fdd1c0eda697",
-    "zh:a69fa0d7831b60afa4289bcb8b65f092a689b959cb49851cfd7401f82872cf8b",
-    "zh:b3b6a8295843aa912157a48a884979566e823539440afbe3ba7fd9bae824d187",
-    "zh:e40b0fe52ba80b17dd2e5c51b48950f077db856a29e856601b0af339bf253a60",
-    "zh:e75550ed062ae00bd148d5f0cbaa60e99c0ea7d7eea0326e9c27c8fdc5a28e26",
-    "zh:f09d0e0c5b10f8165b58566ddf5a42034257a13911174ce4d5e0d268274af737",
+    "h1:7r5bR/yhfIJcQBqRwgZtYK34r7QyYD1FAytxml36FRo=",
+    "h1:N38VbmcbwSUFmwjyNoWDU0qgIRslynxfDtzrLNFVC+g=",
+    "h1:aAYuZ2Qga0CkFwPb1+nfsqqwQzHuIU9eJtg4eWeCtZA=",
+    "zh:04713e10b5bd527e973ed57bf4f274e234559209e4156fda81e49a3f9d54cab7",
+    "zh:0ee1f2cda93dbeb0820fabac3258493809b55cfacf6f4d57b1ae189b968a9ece",
+    "zh:356d92def3e996e102c835a8d5d15fbf0035a7a5a6db313205d0266bea8c2eb3",
+    "zh:47aad82e7a76320642bc21967e2ba67ad2e2a8730780c235e022deb70ed475c5",
+    "zh:551056da25938d4d17376e07882a5d2cefa6ec97ad0d3419c0a7f0e3ff55beaf",
+    "zh:6db753f8251c4ac9963579a9232309b78cf9ece392acf6b85c58bae2d211c8af",
+    "zh:7b10b1e065b292c574b5c27fc00a3ba231e6da161eba389803257c8fa7142868",
+    "zh:96067587af48fd719088be476000e0df89f7869ddb08b1adf379ee0e584d1176",
+    "zh:9b637db5590e2c3615ad4995c83970b0f2d72e9b0aa94b0df4f7788e15e91259",
+    "zh:9bfa33cc4f6804401ba08399059700720637580e2e167165c786dac50c6de523",
+    "zh:ce7d510d47bef0e7a9012e79f5a55d7d2de1dc220c8ff351a1cc4d62687ba8fb",
+    "zh:cf24470c8fd078e57b70d9a7b384d39fc11853fd042e3cffdf8cb018023d99bb",
+    "zh:e4e3f62f45a46b901ce93347dad3a13460e10f7962eca8715fa2e5253dc24af6",
     "zh:f26e0763dbe6a6b2195c94b44696f2110f7f55433dc142839be16b9697fa5597",
   ]
 }
